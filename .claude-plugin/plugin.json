@@ -1,0 +1,5 @@
+{
+  "name": "subscription-samples",
+  "description": "Synthetic plugin group for subscription discovery",
+  "skills": ["./skills/sample-summary"]
+}
